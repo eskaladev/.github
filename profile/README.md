@@ -16,4 +16,4 @@ Eskala es la marca de los proyectos de [Elmer Jacobo](https://elmerjacobo.dev): 
 
 ## Contacto
 
-[hola@eskala.dev](mailto:hola@eskala.dev) · [LinkedIn](https://linkedin.com/in/elmerjacobo97) · [TikTok](https://www.tiktok.com/@elmerjacobo.dev)
+[hola@eskala.dev](mailto:hola@eskala.dev) · [LinkedIn](https://linkedin.com/in/elmerjacobo97) · [TikTok](https://www.tiktok.com/@eskaladev)
